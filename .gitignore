@@ -1,0 +1,11 @@
+/bin/
+/artifacts/
+/backups/
+*.exe
+*.pdb
+*.zip
+*.log
+*-session.txt
+*-session.txt.tmp
+*.user
+.vs/
