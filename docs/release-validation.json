@@ -1,0 +1,32 @@
+{
+  "Status": "pass",
+  "Binary": {
+    "Bytes": 73728,
+    "Sha256": "04ae0a75528ee875a1fcc6ac3009cc8d88bb11fbc6628da0d28427403b5d4514",
+    "NormalizedSha256": "262a4b1b4e51e8642d05d790d119cc70e096e5d9492efa425a8d8d86032d9a11",
+    "ModuleId": "6d85e3dd-af38-4b51-90cf-36c4858d197c",
+    "X64WindowsGui": true,
+    "NormalizedBinaryGuidCount": 1,
+    "NormalizedTextGuidCount": 1
+  },
+  "LaunchedTrainer": false,
+  "AttachedToGame": false,
+  "Reference": {
+    "Bytes": 73728,
+    "Sha256": "bb5b73dc55570be04614d2fa8b91418fafcfcf43a3af113cb263b0747c7fbba9",
+    "NormalizedSha256": "262a4b1b4e51e8642d05d790d119cc70e096e5d9492efa425a8d8d86032d9a11",
+    "ModuleId": "c6b5276c-46d8-4434-9e04-01e378805c3b",
+    "X64WindowsGui": true,
+    "NormalizedBinaryGuidCount": 1,
+    "NormalizedTextGuidCount": 1
+  },
+  "ReferenceEquivalentExceptCompilerBuildIdentifiers": true,
+  "Release": "v5.0.0",
+  "SourceFilesByteExact": 6,
+  "SourceManifest": "source-manifest.json",
+  "CleanSecondBuildEquivalent": true,
+  "CorruptCodeRejected": true,
+  "WrongArchitectureRejected": true,
+  "PrivatePathScan": "pass",
+  "GameplayVerification": "Prior v5 paused-mission record only; no game launch or attach during release preparation."
+}

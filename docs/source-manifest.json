@@ -1,0 +1,41 @@
+{
+  "release": "v5.0.0",
+  "files": [
+    {
+      "path": "src/TrainerEngine.cs",
+      "bytes": 36342,
+      "sha256": "d23c168adc8689ae8616f39fb13e39f45a7136548001c858fce79041b4424eb4",
+      "exact_original_v5_source": true
+    },
+    {
+      "path": "src/TrainerForm.cs",
+      "bytes": 19424,
+      "sha256": "f74d6ae0f13d8bc6980034949d349bbba3b579f86a61190c8171177c76500d08",
+      "exact_original_v5_source": true
+    },
+    {
+      "path": "src/SpecialMoveInput.cs",
+      "bytes": 22382,
+      "sha256": "f2f93e4afc213d17cbe139e26d3b625f3623badf42b8a85cb576daeb38eb812f",
+      "exact_original_v5_source": true
+    },
+    {
+      "path": "src/BattleshipFreeze.cs",
+      "bytes": 22982,
+      "sha256": "880623cffdcc9cd52d03f66adcf6a5ddbe432863e5accb422eb67d235c5b7a48",
+      "exact_original_v5_source": true
+    },
+    {
+      "path": "src/BattleshipEngine.cs",
+      "bytes": 4006,
+      "sha256": "ce9b203b7236d02ce0e43b47a27cc47ff24b81d374399350c655a00dfc834fb9",
+      "exact_original_v5_source": true
+    },
+    {
+      "path": "src/app.manifest",
+      "bytes": 773,
+      "sha256": "8ef6fa4af270014066b4d193de343a12bdbd2e3069710beb8ab43c49bf7241f5",
+      "exact_original_v5_source": true
+    }
+  ]
+}

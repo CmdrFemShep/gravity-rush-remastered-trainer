@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Portable, open-source Gravity Rush Remastered trainer for the native Windows PC port.">
+<title>Gravity Rush Remastered Trainer</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,sans-serif;background:#111923;color:#e8edf3}*{box-sizing:border-box}body{margin:0}main{max-width:880px;margin:auto;padding:64px 24px}a{color:#8cdddb;text-underline-offset:4px}h1{font-size:clamp(2.3rem,6vw,4rem);line-height:1.05;letter-spacing:-.04em;margin:16px 0 24px}h2{font-size:1.3rem;margin-top:38px}p,li{line-height:1.65;color:#c0ccda}.tag{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:#8cdddb}.actions{display:flex;gap:14px;flex-wrap:wrap;margin:28px 0}.button{display:inline-block;padding:14px 20px;border:1px solid #405568;border-radius:8px;text-decoration:none;font-weight:650}.primary{background:#8cdddb;color:#11252b;border-color:#8cdddb}table{width:100%;border-collapse:collapse;background:#172431;border-radius:8px;overflow:hidden}th,td{padding:12px 16px;text-align:left;border-bottom:1px solid #2b3b4a}th{color:#8cdddb}code{font-size:.9em;overflow-wrap:anywhere}footer{margin-top:48px;padding-top:24px;border-top:1px solid #2b3b4a;font-size:.85rem;color:#9caec0}
+</style>
+<main>
+<div class="tag">Windows x64 · Open source · v5.0.0</div>
+<h1>Gravity Rush<br>Remastered Trainer</h1>
+<p>Health, gravity energy, high damage, precious gems, and battleship fire protection for the native PC port. A portable executable with the complete C# source and no game assets.</p>
+<div class="actions">
+<a class="button primary" href="https://github.com/CmdrFemShep/gravity-rush-remastered-trainer/releases/download/v5.0.0/GravityRushTrainer-v5.0.0-win-x64.zip">Download portable ZIP</a>
+<a class="button" href="https://github.com/CmdrFemShep/gravity-rush-remastered-trainer/releases/latest">Latest release</a>
+<a class="button" href="https://github.com/CmdrFemShep/gravity-rush-remastered-trainer">Source &amp; instructions</a>
+</div>
+<h2>Controls</h2>
+<table><thead><tr><th>Key</th><th>Action</th></tr></thead><tbody>
+<tr><td>F1</td><td>Toggle infinite health</td></tr>
+<tr><td>F2</td><td>Toggle infinite gravity energy</td></tr>
+<tr><td>F3</td><td>Toggle high damage</td></tr>
+<tr><td>F4</td><td>Disable toggles and cancel the shortcut</td></tr>
+<tr><td>F5</td><td>Unlock gravity powers once</td></tr>
+<tr><td>F6</td><td>Micro Black Hole input shortcut</td></tr>
+<tr><td>F7</td><td>Freeze battleship fire damage and reignition</td></tr>
+<tr><td>Gem editor</td><td>Read or set 0–9,999,999 precious gems</td></tr>
+</tbody></table>
+<h2>Use the supported build</h2>
+<p>Requires Windows x64, .NET Framework 4.8, and Gravity Rush Remastered <strong>CUSA01113 version 01.00</strong>. Tested with <a href="https://github.com/LucaPazienza/gravityrush_pc/releases/tag/v0.1.15">LucaPazienza’s native port v0.1.15</a>. Different builds are not guaranteed compatible. F6 additionally checks one exact runtime hash; see the README.</p>
+<p>Extract to a writable folder, load gameplay, run the trainer, and click <strong>Attach</strong>. Close it normally to restore toggles. The trainer keeps recovery journals beside its executable and backs up savedata before a session’s first gem edit. F5 and saved gem edits are not undone on exit.</p>
+<p>For F7, pause the burning battleship mission, enable the option, and wait for confirmation before unpausing. Active fires remain to extinguish. Full mission completion and the later city phase have not been verified.</p>
+<h2>Build from source</h2>
+<p>Run <code>.\Build.ps1</code> in Windows PowerShell. No NuGet packages or game files are needed. <a href="https://github.com/CmdrFemShep/gravity-rush-remastered-trainer#build">Build instructions</a> · <a href="https://github.com/CmdrFemShep/gravity-rush-remastered-trainer/blob/main/docs/verification.md">Verification details</a></p>
+<footer>Unofficial fan project, unaffiliated with the game or port developers. Trainer code: MIT license. Game and port rights remain with their respective owners. <a href="https://github.com/LucaPazienza/gravityrush_pc">Native PC port</a>.</footer>
+</main>
+</html>
